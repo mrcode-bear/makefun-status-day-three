@@ -11,3 +11,5 @@ python3 main.py
 ```
 
 Writes the line to `/output/entry.txt`.
+[![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/mrcode-bear/makefun-status-day-three/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/leaderboard)
+[![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/mrcode-bear/makefun-status-day-three/reward.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9)
